@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Quiz - QuizMaster</title>
+    <link rel="stylesheet" href="create.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo"><a href="index.html">QuizMaster</a></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quizzes.html">Browse Quizzes</a></li>
+                </ul>
+            </nav>
+            <div class="user-info">
+                <span id="userGreeting"></span>
+                <button class="logout-btn" onclick="handleLogout()">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Create a New Quiz</h1>
+        <form id="createQuizForm">
+            <div class="form-group">
+                <label for="quizTitle">Quiz Title</label>
+                <input type="text" id="quizTitle" required placeholder="Enter quiz title">
+            </div>
+            <div class="form-group">
+                <label for="quizDescription">Description</label>
+                <textarea id="quizDescription" placeholder="Enter quiz description"></textarea>
+            </div>
+            
+            <h2 style="margin-top: 2rem; margin-bottom: 1.5rem;">Questions</h2>
+            <div id="questionsContainer"></div>
+            
+            <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                <button type="button" class="btn btn-secondary" id="addQuestionBtn">+ Add Question</button>
+                <button type="submit" class="btn btn-success">Create Quiz</button>
+                <a href="quizzes.html" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+
+    <script src="create.js"></script>
+</body>
+</html>
