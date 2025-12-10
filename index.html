@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Create & Take Quizzes</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">QuizMaster</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quizzes.html" id="browseNav" style="display: none;">Browse Quizzes</a></li>
+                    <li><a href="create.html" id="createNav" style="display: none;">Create Quiz</a></li>
+                </ul>
+            </nav>
+            <div class="user-info">
+                <span id="userGreeting" style="display: none;">Welcome, <strong id="username"></strong></span>
+                <button class="logout-btn" id="logoutBtn" style="display: none;" onclick="handleLogout()">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="app">
+        <div class="container">
+            <div class="hero">
+                <h1 class="hero-title">Welcome to QuizMaster</h1>
+                <p class="hero-subtitle">Create engaging quizzes and test your knowledge</p>
+                <div class="hero-actions" id="heroActions">
+                    <a href="login.html" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
