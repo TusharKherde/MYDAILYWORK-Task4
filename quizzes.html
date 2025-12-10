@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Quizzes - QuizMaster</title>
+    <link rel="stylesheet" href="quizzes.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo"><a href="index.html">QuizMaster</a></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="create.html">Create Quiz</a></li>
+                </ul>
+            </nav>
+            <div class="user-info">
+                <span id="userGreeting"></span>
+                <button class="logout-btn" onclick="handleLogout()">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Available Quizzes</h1>
+        <div id="quizzesList"></div>
+    </div>
+
+    <script src="quizzes.js"></script>
+</body>
+</html>
